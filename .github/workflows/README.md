@@ -1,8 +1,10 @@
-# .github/
+# .github/workflows/
 
-**Purpose:** CI configuration.
+**Purpose:** CI configuration (GitHub Actions). Actions only runs `.yml`/`.yaml` files here; this README is ignored by CI.
 
-- `workflows/e2e.yml` runs on push to `main`, on PRs, on weekday nights, and manually (with an optional `grep` tag filter).
+> ⚠️ Keep this README **here**, not in `.github/`. GitHub shows `.github/README.md` as the repo homepage instead of the root `README.md`.
+
+- `e2e.yml` runs on push to `main`, on PRs, on weekday nights, and manually (with an optional `grep` tag filter).
 - **Single job** (no sharding), guarded by a `concurrency` group: staging rate-limits by request volume (403), so suites must never overlap.
 - Steps: typecheck + lint, then Playwright (all tiers, see ADR-003), then the **Allure 3 report** with history, then the job summary, then artifacts.
 - `@live` is always excluded (no real calls from CI).

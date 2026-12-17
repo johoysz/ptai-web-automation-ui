@@ -17,6 +17,7 @@ knowledge only in chat.
 6. Open bugs: the test asserts the CORRECT behaviour, is tagged `@known-bug`, calls `await knownBug('BUG-###', …)`, and **fails until fixed** (ADR-004). Never use `test.fail()`. Keep a note in `docs/vault/bugs/`.
 7. Tiered coverage (ADR-003): untagged tests run on Chromium only. Add `@cross-browser` / `@mobile` only when another engine or viewport can find a different bug.
 8. Every folder has a `README.md` describing its purpose. Keep it current when you add files or folders.
+   **Exception:** never create `.github/README.md` or `docs/README.md`. GitHub would show it as the repo homepage instead of the root `README.md`. Document `.github/` in `.github/workflows/README.md`.
 
 ## Commands
 ```bash

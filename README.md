@@ -28,7 +28,7 @@ npm run report
 | [`docs/vault/`](docs/vault/README.md) | **Obsidian vault**: app knowledge, exploratory notes, bugs, test plans, conventions, ADRs |
 | [`.claude/agents/`](.claude/agents/README.md) | Custom Claude Code subagents (explorer, writer, healer, reviewer) |
 | [`.claude/commands/`](.claude/README.md) | Slash commands (`/explore`, `/new-page`, `/log-bug`, `/vault-sync`, `/heal`) |
-| `.github/workflows/` | CI pipeline |
+| [`.github/workflows/`](.github/workflows/README.md) | CI pipeline (GitHub Actions) |
 | [`scripts/`](scripts/README.md) | CI helper scripts (Allure job summary) |
 | `allurerc.mjs` | Allure 3 report config: categories, history |
 | `CLAUDE.md` | Rules Claude follows in this repo |
